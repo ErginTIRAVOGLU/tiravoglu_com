@@ -15,8 +15,7 @@ function App() {
           <li><a href="https://medocanlireklam.vercel.app/" target="_blank" rel="noreferrer">Canlı Yayın Reklam</a></li>
           <li><a href="https://medo-sorusor.vercel.app/" target="_blank" rel="noreferrer">Soru Yarışması</a></li>
           <li><a href="https://medoqrmenu.vercel.app/" target="_blank" rel="noreferrer">QrMenu</a></li>
-          <li><a href="https://medovideokurs.vercel.app/" target="_blank" rel="noreferrer">Online Toplantı Canlı Kurs</a></li>
-          
+          <li><a href="https://medovideokurs.vercel.app/" target="_blank" rel="noreferrer">Online Toplantı Canlı Kurs</a></li>          
           <li><a href="https://lovadigitalmenu.vercel.app/" target="_blank" rel="noreferrer">Digital Signage</a></li>
           <li><a href="https://lova-qrlist.vercel.app/" target="_blank" rel="noreferrer">QrList</a></li>
           <li><a href="https://lovastream.vercel.app/" target="_blank" rel="noreferrer">Stream Tips</a></li>
@@ -29,6 +28,9 @@ function App() {
           <li><a href="https://habit-constellation-tracker.lovable.app/" target="_blank" rel="noreferrer">Habbit Tracker</a></li> 
           <li><a href="https://prompt-planning-studio.vercel.app/" target="_blank" rel="noreferrer">Fatura Ödeme Takip</a></li> 
           <li><a href="https://clear-path-runbook.lovable.app/" target="_blank" rel="noreferrer">Dijital Günlük ve İçsel Farkındalık Sitesi</a></li> 
+ <li><a href="https://screenshot-soul-match-576.lovable.app/" target="_blank" rel="noreferrer">Qr Giriş Çıkış PDKS</a></li> 
+ <li><a href="https://makbuz-masraf-merkezi.lovable.app/" target="_blank" rel="noreferrer">Fiş Slip Oku Kaydet</a></li> 
+ <li><a href="https://south-match.lovable.app/" target="_blank" rel="noreferrer">Ortak Fikirler Arkadaşlık Sitesi</a></li> 
         </ul>
       </header>
     
